@@ -1,0 +1,22 @@
+    [
+        {
+            "wantedProduct" : "iphone 13 pro",
+            "userEmail" : "udemytest92@test.com",
+            "userPsw" :  "Test12345*",
+            "userCVV" : "123",
+            "userExpiryMonth" : "10",
+            "userExpiryDay" : "20",
+            "countryInitials" : "ven",
+            "checkoutCountry" : "Venezuela"
+        },
+        {
+            "wantedProduct" : "ZARA COAT 3",
+            "userEmail" : "udemytest92@test.com",
+            "userPsw" :  "Test12345*",
+            "userCVV" : "123",
+            "userExpiryMonth" : "10",
+            "userExpiryDay" : "20",
+            "countryInitials" : "ven",
+            "checkoutCountry" : "Venezuela"
+        }
+    ]
