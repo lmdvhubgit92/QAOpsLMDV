@@ -22,7 +22,7 @@ const config = ({
     // actionTimeout: 10 * 1000,
     // navigationTimeout: 30 * 1000,
     screenshot: 'on',
-    // trace: 'off',
+    trace: 'on-first-retry',
 
 
 

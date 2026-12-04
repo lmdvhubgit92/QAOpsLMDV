@@ -4,7 +4,7 @@ const dataSet = JSON.parse(JSON.stringify(require('../TestData/clientAppPOMTestD
 
 for (const data of dataSet)
 {
-test(`@Web Add item to cart, Checkout and review order Id for the product: ${data.wantedProduct}`, async ({ page }) => {
+test(`Add item to cart, Checkout and review order Id for the product: ${data.wantedProduct}`, async ({ page }) => {
     const poManager = new POManager(page);
     const loginPage = poManager.getLoginPage();
     await loginPage.landOnPage();
