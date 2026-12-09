@@ -15,6 +15,7 @@ export class DashboardPage {
     }
 
     async SearchAndSelect(wantedProduct: string) {
+        await this.products.first().waitFor();
         const totalPrd = await this.products.count();
         for (let i = 0; i < totalPrd; i++) {
             if (await this.products.nth(i).locator("b").textContent() === wantedProduct) {
